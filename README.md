@@ -1,16 +1,33 @@
-## Hi there 👋
+# Greetings, I'm RubySpark89
 
-<!--
-**RubySpark89/RubySpark89** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine learning engineer. Powered by coffee and curiosity.
 
-Here are some ideas to get you started:
+I'm a machine learning engineer. Small tools, big plans. Writing from Oulu Finland.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech I use
+
+- `TypeScript & React`
+- `TypeScript, React & Node.js`
+- `Go & Docker`
+- `PHP`
+- `OCaml`
+
+## About me
+
+- 📍 Based in Oulu Finland
+- 🎯 Interested in CSS and open source
+
+## Off-screen
+
+- Loves street photography
+- Collecting hobbies faster than time
+
+## Spoken languages
+
+- Speaks Latvian, Japanese & a bit of Ukrainian
+
+## Interests
+
+- CSS
+- open source
+- side projects
